@@ -1949,6 +1949,25 @@ class M17nTranslitTestCase(unittest.TestCase):
             'show ')
 
     @unittest.skipUnless(
+        M17N_DB_VERSION >= (1, 8, 21),
+        'Skipping because m17n-db is too old')
+    def test_vi_dd_after_initial(self) -> None:
+        trans = self.get_transliterator_or_skip('vi-telex')
+        # dd after another initial still gives đ.
+        self.assertEqual(trans.transliterate(list('sddt')), 'sđt')
+        self.assertEqual(trans.transliterate(list('vndd')), 'vnđ')
+        self.assertEqual(trans.transliterate(list('gdd')), 'gđ')
+        # Backspace that removes all vowels keeps the initial in the
+        # preedit, so a late d still changes it, and the vowels typed
+        # again start afresh.
+        self.assertEqual(
+            trans.transliterate(list('di') + ['BackSpace'] + list('ed')),
+            'đe')
+        self.assertEqual(
+            trans.transliterate(list('na') + ['BackSpace'] + list('ast')),
+            'nát')
+
+    @unittest.skipUnless(
         M17N_DB_VERSION >= (1, 8, 18),
         'Skipping because m17n-db is too old')
     def test_vi_english_words(self) -> None:
