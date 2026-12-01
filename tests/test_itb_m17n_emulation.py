@@ -38,7 +38,7 @@ from unittest import mock
 # pylint: disable=wrong-import-position
 from gi import require_version
 require_version('IBus', '1.0')
-from gi.repository import IBus  # ty: ignore[import-not-found]
+from gi.repository import IBus  # ty: ignore[missing-module-member]
 require_version('GLib', '2.0')
 from gi.repository import GLib # type: ignore
 # pylint: enable=wrong-import-position

@@ -37,7 +37,7 @@ import subprocess
 import gettext
 from gi import require_version
 require_version('IBus', '1.0')
-from gi.repository import IBus  # ty: ignore[import-not-found]
+from gi.repository import IBus  # ty: ignore[missing-module-member]
 require_version('GLib', '2.0')
 from gi.repository import GLib # type: ignore
 from itb_gtk import Gdk, Gtk, GTK_MAJOR, GTK_VERSION
