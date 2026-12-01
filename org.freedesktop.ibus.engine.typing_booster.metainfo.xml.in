@@ -47,6 +47,20 @@
   <url type="translate">https://translate.fedoraproject.org/projects/ibus-typing-booster/</url>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="2.31.6" date="2026-12-01" urgency="medium">
+      <url>https://github.com/mike-fabian/ibus-typing-booster/releases/tag/2.31.6</url>
+      <description>
+        <p>Bug fixes and enhancements</p>
+        <ul>
+          <li>
+            Translation update from Weblate (New: lv 100%)
+          </li>
+          <li>
+            New test cases for Vietnamese (by nguyenphivn &lt;vietphi.dang@gmail.com&gt;)
+          </li>
+        </ul>
+      </description>
+    </release>
     <release version="2.31.5" date="2026-11-13" urgency="medium">
       <url>https://github.com/mike-fabian/ibus-typing-booster/releases/tag/2.31.5</url>
       <description>

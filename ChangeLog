@@ -1,4 +1,9 @@
 * Author: Mike FABIAN <mfabian@redhat.com>
+* 01 Dez 2026 Release 2.31.6
+* Translation update from Weblate (New: lv 100%)
+* New testcases for Vietnamese (nguyenphivn <vietphi.dang@gmail.com>)
+
+* Author: Mike FABIAN <mfabian@redhat.com>
 * 13 Nov 2026 Release 2.31.5
 * Fix hidden candidate problem for vi-telex (See: https://github.com/mike-fabian/m17n-db/issues/15#issuecomment-6821599541)
 * New test cases for Vietnamese (nguyenphivn <vietphi.dang@gmail.com>)
