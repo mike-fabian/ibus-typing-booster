@@ -1949,7 +1949,7 @@ class M17nTranslitTestCase(unittest.TestCase):
             'show ')
 
     @unittest.skipUnless(
-        M17N_DB_VERSION >= (1, 8, 21),
+        M17N_DB_VERSION >= (1, 8, 20),
         'Skipping because m17n-db is too old')
     def test_vi_dd_after_initial(self) -> None:
         trans = self.get_transliterator_or_skip('vi-telex')
