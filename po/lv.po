@@ -8,7 +8,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://github.com/mike-fabian/ibus-typing-booster/"
 "issues\n"
 "POT-Creation-Date: 2026-11-11 01:46+0100\n"
-"PO-Revision-Date: 2026-11-19 22:54+0000\n"
+"PO-Revision-Date: 2026-12-03 16:34+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/ibus-"
 "typing-booster/app/lv/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: engine/emoji-picker.desktop.in.in:2 engine/emoji_picker.py:295
 #: org.freedesktop.ibus.engine.typing_booster.emoji_picker.metainfo.xml.in:6
@@ -240,7 +240,7 @@ msgstr "Nav runas atpazīšanai atbalstītas valodas."
 #: engine/hunspell_table.py:7274
 #, python-format
 msgid "“Google application credentials” file “%s” not found."
-msgstr "„Google application credentials” fails „%s” nav atrasts."
+msgstr "„Google application credentials” datne „%s” nav atrasta."
 
 #: engine/hunspell_table.py:7285
 msgid "Failed to init Google speech-to-text. See debug.log."
@@ -338,7 +338,7 @@ msgstr ""
 
 #: engine/itb_util_core.py:4812 engine/itb_util_core.py:5591
 msgid "File not found"
-msgstr "Fails nav atrasts"
+msgstr "Datne nav atrasta"
 
 #: engine/itb_util_core.py:4815 engine/itb_util_core.py:5594
 msgid "Permission error"
@@ -407,7 +407,7 @@ msgstr "Tiešsaistes dokumentācija:"
 
 #: engine/g_compat_helpers.py:1200 setup/main.py:5545
 msgid "Open File ..."
-msgstr "Atvērt failu ..."
+msgstr "Atvērt datni ..."
 
 #: engine/g_compat_helpers.py:1224 setup/main.py:3315 setup/main.py:4054
 #: setup/main.py:4395 setup/main.py:5499 setup/main.py:5532 setup/main.py:5554
@@ -463,7 +463,7 @@ msgstr "Opcijas"
 #. candidate, he can define such a custom shortcut here.
 #: setup/main.py:381
 msgid "Custom shortcuts"
-msgstr "Pielāgoti īsinājumtaustiņi"
+msgstr "Pielāgotas saīsnes"
 
 #. Translators: This is the label of a tab in the setup tool.
 #. Here the user can customize the key bindings to execute
@@ -653,8 +653,8 @@ msgid ""
 msgstr ""
 "Ja vienlaikus tiek lietotas vairākas ievades metodes, viena no tām tiek "
 "lietota pirmsrediģēšanai. To, kura ievades metode tiek lietota "
-"pirmsrediģēšanai, var mainīt izvēlnē vai ar īsinājumtaustiņiem. Ja šī opcija "
-"ir iespējota, šāda izmaiņa tiek atcerēta arī pēc sesijas pārstartēšanas."
+"pirmsrediģēšanai, var mainīt izvēlnē vai ar saīsnēm. Ja šī opcija ir "
+"iespējota, šāda izmaiņa tiek atcerēta arī pēc sesijas pārstartēšanas."
 
 #. Translators: If more than one input method is used at
 #. the same time, one of them is used for the preedit.
@@ -1012,11 +1012,11 @@ msgstr "Nerādīt ieteikumus, ja ievadīts mazāk rakstzīmju par šo skaitu."
 #. sound is played on error
 #: setup/main.py:1108
 msgid "Play sound file on error"
-msgstr "Kļūdas gadījumā atskaņot skaņas failu"
+msgstr "Kļūdas gadījumā atskaņot skaņas datni"
 
 #: setup/main.py:1110
 msgid "Here you can choose whether a sound file is played if an error occurs."
-msgstr "Šeit varat izvēlēties, vai kļūdas gadījumā atskaņot skaņas failu."
+msgstr "Šeit varat izvēlēties, vai kļūdas gadījumā atskaņot skaņas datni."
 
 #. Translators: When the debug level is greater than 0,
 #. debug information may be printed to the log file and
@@ -1030,7 +1030,7 @@ msgid ""
 "When greater than 0, debug information may be printed to the log file and "
 "debug information may also be shown graphically."
 msgstr ""
-"Ja lielāks par 0, atkļūdošanas informācija var tikt izdrukāta žurnāla failā "
+"Ja lielāks par 0, atkļūdošanas informācija var tikt izdrukāta žurnāla datnē "
 "un var tikt parādīta arī grafiski."
 
 #. Translators: A button used to popup a file selector to
@@ -1038,11 +1038,11 @@ msgstr ""
 #. reading that text file.
 #: setup/main.py:1169
 msgid "Learn from text file"
-msgstr "Mācīties no teksta faila"
+msgstr "Mācīties no teksta datnes"
 
 #: setup/main.py:1171
 msgid "Learn your style by reading a text file"
-msgstr "Apgūt Jūsu stilu, lasot teksta failu"
+msgstr "Apgūt Jūsu stilu, lasot teksta datni"
 
 #. Translators: A button used to delete all personal
 #. language data learned from typing or from reading files.
@@ -1054,7 +1054,7 @@ msgstr "Dzēst apgūtos datus"
 msgid ""
 "Delete all personal language data learned from typing or from reading files"
 msgstr ""
-"Dzēst visus personiskos valodas datus, kas apgūti rakstot vai lasot failus"
+"Dzēst visus personiskos valodas datus, kas apgūti rakstot vai lasot datnes"
 
 #. Translators: This is the header of the list of
 #. dictionaries which are currently set up to be used by
@@ -1800,15 +1800,15 @@ msgstr "Sistēmas uzvedne, kas nosaka, kā MI atbild."
 #. Translators:
 #: setup/main.py:2587 setup/main.py:3818
 msgid "Set “Google application credentials” .json file:"
-msgstr "Iestatīt „Google application credentials” .json failu:"
+msgstr "Iestatīt „Google application credentials” .json datni:"
 
 #: setup/main.py:2589
 msgid "Full path of the “Google application credentials” .json file."
-msgstr "„Google application credentials” .json faila pilns ceļš."
+msgstr "„Google application credentials” .json datnes pilns ceļš."
 
 #: setup/main.py:2595
 msgid "File not yet set."
-msgstr "Fails vēl nav iestatīts."
+msgstr "Datne vēl nav iestatīta."
 
 #. Translators: This is a button to add an autosetting.
 #. “Autosettings” are settings which may change automatically
@@ -1891,7 +1891,7 @@ msgstr "Vai turpināt?"
 
 #: setup/main.py:3904
 msgid "Select .wav sound file:"
-msgstr "Atlasiet .wav skaņas failu:"
+msgstr "Atlasiet .wav skaņas datni:"
 
 #: setup/main.py:4068
 msgid "Add dictionary"
@@ -1945,12 +1945,12 @@ msgstr ""
 #: setup/main.py:5551
 #, python-format
 msgid "Learned successfully from file %(filename)s."
-msgstr "Veiksmīgi apgūts no faila %(filename)s."
+msgstr "Veiksmīgi apgūts no datnes %(filename)s."
 
 #: setup/main.py:5559
 #, python-format
 msgid "Learning from file %(filename)s failed."
-msgstr "Mācīšanās no faila %(filename)s neizdevās."
+msgstr "Mācīšanās no datnes %(filename)s neizdevās."
 
 #. Translators: This is the text in the centre of a small
 #. dialog window, trying to confirm whether the user is
@@ -1968,7 +1968,7 @@ msgid ""
 "reading files?"
 msgstr ""
 "Vai tiešām vēlaties dzēst visus valodas datus, kas apgūti rakstot vai lasot "
-"failus?"
+"datnes?"
 
 #: setup/main.py:7641
 msgid "ibus is not running."
