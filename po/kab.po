@@ -10,7 +10,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://github.com/mike-fabian/ibus-typing-booster/"
 "issues\n"
 "POT-Creation-Date: 2026-11-11 01:46+0100\n"
-"PO-Revision-Date: 2026-02-09 17:58+0000\n"
+"PO-Revision-Date: 2026-12-09 06:13+0000\n"
 "Last-Translator: ButterflyOfFire "
 "<butterflyoffire@users.noreply.translate.fedoraproject.org>\n"
 "Language-Team: Kabyle <https://translate.fedoraproject.org/projects/ibus-"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: engine/emoji-picker.desktop.in.in:2 engine/emoji_picker.py:295
 #: org.freedesktop.ibus.engine.typing_booster.emoji_picker.metainfo.xml.in:6
@@ -1635,7 +1635,7 @@ msgstr "Aseqdan n AI:"
 #. ramalama server used for AI (Artificial Intelligence).
 #: setup/main.py:2471
 msgid "Connection status to the AI server."
-msgstr ""
+msgstr "Addad n tuqqna ɣer uqeddac n TT AI"
 
 #. Translators: “Model:” specifies the LLM (Large Language
 #. Model) to be used with ollama or ramalama.
