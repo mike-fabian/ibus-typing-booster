@@ -1,4 +1,10 @@
 * Author: Mike FABIAN <mfabian@redhat.com>
+* 18 Dez 2026 Release 2.31.7
+* Locate the test XCompose file relative to the test file, so the installed tests work with gnome-desktop-testing-runner, which runs each test in an empty temporary directory (by Zoltan Balogh <zbalogh@suse.com>)
+* Update emoji annotations from CLDR
+* Translation update from Weblate (kab 74.0%, lv 100%, zh_TW 100%)
+
+* Author: Mike FABIAN <mfabian@redhat.com>
 * 01 Dez 2026 Release 2.31.6
 * Translation update from Weblate (New: lv 100%)
 * New testcases for Vietnamese (nguyenphivn <vietphi.dang@gmail.com>)

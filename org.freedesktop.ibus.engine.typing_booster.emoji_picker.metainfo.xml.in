@@ -41,6 +41,27 @@
   <url type="translate">https://translate.fedoraproject.org/projects/ibus-typing-booster/</url>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="2.31.7" date="2026-12-18" urgency="medium">
+      <url>https://github.com/mike-fabian/ibus-typing-booster/releases/tag/2.31.7</url>
+      <description>
+        <p>Bug fixes and enhancements</p>
+        <ul>
+          <li>
+            Locate the test XCompose file relative to the test file,
+            so the installed tests work with
+            gnome-desktop-testing-runner, which runs each test in an
+            empty temporary directory (by Zoltan Balogh
+            &lt;zbalogh@suse.com&gt;)
+          </li>
+          <li>
+            Translation update from Weblate (kab 74.0%, lv 100%, zh_TW 100%)
+          </li>
+          <li>
+            Update emoji annotations from CLDR
+          </li>
+        </ul>
+      </description>
+    </release>
     <release version="2.31.6" date="2026-12-01" urgency="medium">
       <url>https://github.com/mike-fabian/ibus-typing-booster/releases/tag/2.31.6</url>
       <description>
