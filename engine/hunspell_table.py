@@ -43,13 +43,14 @@ from typing import (
     Callable,
     Literal,
     Optional,
+    TypedDict,
     Union,
 )
 
 # pylint: disable=wrong-import-position
 from gi import require_version
 require_version('IBus', '1.0')
-from gi.repository import IBus  # ty: ignore[missing-module-member]
+from gi.repository import IBus
 require_version('Gio', '2.0')
 from gi.repository import Gio  # type: ignore
 require_version('GLib', '2.0')
@@ -198,6 +199,11 @@ def _timeout_add_safe(
 
 GLib.idle_add = _idle_add_safe
 GLib.timeout_add = _timeout_add_safe
+
+class _CaseModeEntry(TypedDict):
+    next: str
+    previous: str
+    function: Callable[[str], str]
 
 @dataclass(frozen=False)
 class SurroundingText:
@@ -735,7 +741,7 @@ class TypingBoosterEngine(IBus.Engine):
         self._page_size = max(self._page_size, 1)
         self._page_size = min(self._page_size, 9)
 
-        self._lookup_table_orientation: int = self._settings_dict[
+        self._lookup_table_orientation: IBus.Orientation = self._settings_dict[
             'lookuptableorientation']['user']
 
         self._preedit_underline: int = self._settings_dict[
@@ -990,7 +996,7 @@ class TypingBoosterEngine(IBus.Engine):
         #
         # 'title' does not seem very useful, so when using 'next' or
         # 'previous', 'title' is skipped.
-        self._case_modes = {
+        self._case_modes: dict[str, _CaseModeEntry] = {
             'orig': {
                 'next': 'capitalize',
                 'previous': 'lower',
@@ -1175,10 +1181,10 @@ class TypingBoosterEngine(IBus.Engine):
         self._current_auxiliary_text.visible = False
 
     def update_auxiliary_text( # pylint: disable=arguments-differ
-            self, content: IBus.Text, visible: bool) -> None:
-        super().update_auxiliary_text(content, visible)
+            self, text: IBus.Text, visible: bool) -> None:
+        super().update_auxiliary_text(text, visible)
         self._current_auxiliary_text.visible = visible
-        self._current_auxiliary_text.content = content
+        self._current_auxiliary_text.content = text
 
     def show_preedit_text(self) -> None: # pylint: disable=arguments-differ
         super().show_preedit_text()
@@ -1189,24 +1195,24 @@ class TypingBoosterEngine(IBus.Engine):
         self._current_preedit_text.visible = False
 
     def update_preedit_text( # pylint: disable=arguments-differ
-            self, content: IBus.Text, cursor_pos: int, visible: bool) -> None:
-        super().update_preedit_text(content, cursor_pos, visible)
-        self._current_preedit_text.content = content
+            self, text: IBus.Text, cursor_pos: int, visible: bool) -> None:
+        super().update_preedit_text(text, cursor_pos, visible)
+        self._current_preedit_text.content = text
         self._current_preedit_text.cursor_pos = cursor_pos
         self._current_preedit_text.visible = visible
 
     def update_preedit_text_with_mode( # pylint: disable=arguments-differ
             self,
-            content: IBus.Text,
+            text: IBus.Text,
             cursor_pos: int,
             visible: bool,
-            focus_mode: int) -> None:
+            mode: int) -> None:
         super().update_preedit_text_with_mode(
-            content, cursor_pos, visible, focus_mode)
-        self._current_preedit_text.content = content
+            text, cursor_pos, visible, mode)
+        self._current_preedit_text.content = text
         self._current_preedit_text.cursor_pos = cursor_pos
         self._current_preedit_text.visible = visible
-        self._current_preedit_text.focus_mode = focus_mode
+        self._current_preedit_text.focus_mode = mode
 
     @property
     def has_osk(self) -> bool:
@@ -6644,7 +6650,7 @@ class TypingBoosterEngine(IBus.Engine):
 
     def set_lookup_table_orientation(
             self,
-            orientation: Union[int, Any],
+            orientation: Union[int, IBus.Orientation, Any],
             update_gsettings: bool = True) -> None:
         '''Sets the orientation of the lookup table
 
@@ -6665,7 +6671,7 @@ class TypingBoosterEngine(IBus.Engine):
         if orientation == self._lookup_table_orientation:
             return
         if 0 <= orientation <= 2:
-            self._lookup_table_orientation = orientation
+            self._lookup_table_orientation = IBus.Orientation(orientation)
             self._lookup_table.set_orientation(self._lookup_table_orientation)
             self._clear_input_and_update_ui()
             if update_gsettings:

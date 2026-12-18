@@ -38,7 +38,7 @@ from unittest import mock
 # pylint: disable=wrong-import-position
 from gi import require_version
 require_version('IBus', '1.0')
-from gi.repository import IBus  # ty: ignore[missing-module-member]
+from gi.repository import IBus
 require_version('GLib', '2.0')
 from gi.repository import GLib # type: ignore
 # pylint: enable=wrong-import-position
@@ -192,9 +192,10 @@ class ItbTestCase(unittest.TestCase):
         sys.path.insert(0, "../engine")
         importlib.reload(hunspell_table)
         sys.path.pop(0)
-        self.bus = IBus.Bus()
-        self.database = tabsqlitedb.TabSqliteDb(user_db_file=':memory:')
-        self.engine = hunspell_table.TypingBoosterEngine(
+        self.bus: IBus.Bus = IBus.Bus()
+        self.database: tabsqlitedb.TabSqliteDb = tabsqlitedb.TabSqliteDb(
+            user_db_file=':memory:')
+        self.engine: hunspell_table.TypingBoosterEngine = hunspell_table.TypingBoosterEngine(
             self.bus,
             '/com/redhat/IBus/engines/typing_booster/typing_booster/engine/0',
             self.database,
@@ -202,7 +203,7 @@ class ItbTestCase(unittest.TestCase):
             unit_test=True)
         self.backup_original_settings()
         self.set_default_settings()
-        self._compose_sequences = itb_util_core.ComposeSequences()
+        self._compose_sequences: itb_util_core.ComposeSequences = itb_util_core.ComposeSequences()
 
     def tearDown(self) -> None:
         self.restore_original_settings()

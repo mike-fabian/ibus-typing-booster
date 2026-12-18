@@ -1,2 +1,2 @@
 [tool.ty.environment]
-extra-paths = ['engine', 'tests']
+extra-paths = ['engine', 'tests', 'stubs']

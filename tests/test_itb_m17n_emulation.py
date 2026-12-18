@@ -38,7 +38,7 @@ from unittest import mock
 # pylint: disable=wrong-import-position
 from gi import require_version
 require_version('IBus', '1.0')
-from gi.repository import IBus  # ty: ignore[missing-module-member]
+from gi.repository import IBus
 require_version('GLib', '2.0')
 from gi.repository import GLib # type: ignore
 # pylint: enable=wrong-import-position
@@ -207,7 +207,7 @@ class ItbM17nEmuTestCase(unittest.TestCase):
         sys.path.insert(0, "../engine")
         importlib.reload(hunspell_table)
         sys.path.pop(0)
-        self.bus = IBus.Bus()
+        self.bus: IBus.Bus = IBus.Bus()
         self.database: Optional[tabsqlitedb.TabSqliteDb] = None
         self.engine: Optional[hunspell_table.TypingBoosterEngine] = None
 
