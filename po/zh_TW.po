@@ -5,15 +5,16 @@
 # Anonymous <noreply@weblate.org>, 2019, 2020.
 # Jean-Baptiste Holcroft <jean-baptiste@holcroft.fr>, 2019.
 # hsu zangmen <chzang55@gmail.com>, 2025.
-# Weblate Translation Memory <noreply-mt-weblate-translation-memory@weblate.org>, 2025.
+# Weblate Translation Memory <noreply-mt-weblate-translation-memory@weblate.org>, 2025, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://github.com/mike-fabian/ibus-typing-booster/"
 "issues\n"
 "POT-Creation-Date: 2026-11-11 01:46+0100\n"
-"PO-Revision-Date: 2026-08-27 13:42+0000\n"
-"Last-Translator: Mike FABIAN <mfabian@redhat.com>\n"
+"PO-Revision-Date: 2026-12-15 09:45+0000\n"
+"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
+"memory@weblate.org>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
 "projects/ibus-typing-booster/app/zh_TW/>\n"
 "Language: zh_TW\n"
@@ -21,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: engine/emoji-picker.desktop.in.in:2 engine/emoji_picker.py:295
 #: org.freedesktop.ibus.engine.typing_booster.emoji_picker.metainfo.xml.in:6
@@ -202,7 +203,7 @@ msgstr "Unicode 符號和表情符號預測"
 #: engine/hunspell_table.py:1110 engine/hunspell_table.py:1111
 #: setup/main.py:776
 msgid "Off the record mode"
-msgstr ""
+msgstr "關閉錄影模式"
 
 #: engine/hunspell_table.py:2619
 msgid "Highest priority dictionary"
@@ -715,7 +716,7 @@ msgstr "繪文字"
 #. monochrome.
 #: setup/main.py:745
 msgid "Text"
-msgstr ""
+msgstr "文字"
 
 #. Translators: This option is to use unqualified emoji
 #. sequences. When this style is used, some emoji may display
@@ -1240,7 +1241,7 @@ msgstr ""
 #. candidate list.
 #: setup/main.py:1676
 msgid "Never"
-msgstr ""
+msgstr "永不"
 
 #. Translators: A value of the combobox to choose whether to
 #. show the raw input in the auxiliary text.  The auxiliary
@@ -1256,7 +1257,7 @@ msgstr ""
 #. candidate list.
 #: setup/main.py:1686
 msgid "Always"
-msgstr ""
+msgstr "總是"
 
 #. Translators: Here one can choose how many suggestion
 #. candidates to show in one page of the candidate list.
@@ -1729,7 +1730,7 @@ msgstr ""
 #. Model) to be used with ollama or ramalama.
 #: setup/main.py:2486
 msgid "Model:"
-msgstr ""
+msgstr "型號："
 
 #. Translators: The limit of how many past messages are
 #. sent to the AI for context.
