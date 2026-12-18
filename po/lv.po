@@ -8,7 +8,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://github.com/mike-fabian/ibus-typing-booster/"
 "issues\n"
 "POT-Creation-Date: 2026-11-11 01:46+0100\n"
-"PO-Revision-Date: 2026-12-03 16:34+0000\n"
+"PO-Revision-Date: 2026-12-15 09:45+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/ibus-"
 "typing-booster/app/lv/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: engine/emoji-picker.desktop.in.in:2 engine/emoji_picker.py:295
 #: org.freedesktop.ibus.engine.typing_booster.emoji_picker.metainfo.xml.in:6
@@ -991,7 +991,7 @@ msgstr ""
 "pirmsrediģēšanas tekstu, pievienojot atstarpi.  Piemēram, ja „.” ir "
 "automātiskās apstiprināšanas rakstzīme, teikuma beigās atstarpe nav jāievada "
 "manuāli. Šo sarakstu var brīvi rediģēt, saprātīga vērtība varētu būt „.,;:?!)"
-"”. Sarakstam nevajadzētu pievienot rakstzīmes, kas vajadzīgas Jūsu ievades "
+"”. Sarakstam nevajadzētu pievienot rakstzīmes, kas vajadzīgas jūsu ievades "
 "metodei, piemēram, ja lietojat Latin-Pre (t-latn-pre), nebūtu prātīgi "
 "pievienot sarakstam „.”, jo tad nevarētu ievadīt „.s”, lai iegūtu „ṡ”. Šo "
 "funkciju var arī pilnībā atspējot, atstājot sarakstu tukšu (tas ir "
@@ -1042,7 +1042,7 @@ msgstr "Mācīties no teksta datnes"
 
 #: setup/main.py:1171
 msgid "Learn your style by reading a text file"
-msgstr "Apgūt Jūsu stilu, lasot teksta datni"
+msgstr "Apgūt jūsu stilu, lasot teksta datni"
 
 #. Translators: A button used to delete all personal
 #. language data learned from typing or from reading files.
