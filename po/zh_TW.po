@@ -4,7 +4,7 @@
 # Mike FABIAN <mfabian@redhat.com>, 2019, 2020, 2022, 2026.
 # Anonymous <noreply@weblate.org>, 2019, 2020.
 # Jean-Baptiste Holcroft <jean-baptiste@holcroft.fr>, 2019.
-# hsu zangmen <chzang55@gmail.com>, 2025.
+# hsu zangmen <chzang55@gmail.com>, 2025, 2026.
 # Weblate Translation Memory <noreply-mt-weblate-translation-memory@weblate.org>, 2025, 2026.
 msgid ""
 msgstr ""
@@ -12,9 +12,8 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://github.com/mike-fabian/ibus-typing-booster/"
 "issues\n"
 "POT-Creation-Date: 2026-11-11 01:46+0100\n"
-"PO-Revision-Date: 2026-12-15 09:45+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"PO-Revision-Date: 2026-12-18 04:03+0000\n"
+"Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
 "projects/ibus-typing-booster/app/zh_TW/>\n"
 "Language: zh_TW\n"
@@ -203,7 +202,7 @@ msgstr "Unicode 符號和表情符號預測"
 #: engine/hunspell_table.py:1110 engine/hunspell_table.py:1111
 #: setup/main.py:776
 msgid "Off the record mode"
-msgstr "關閉錄影模式"
+msgstr "關閉記錄模式"
 
 #: engine/hunspell_table.py:2619
 msgid "Highest priority dictionary"
@@ -496,7 +495,7 @@ msgstr "外觀"
 #. (Artificial Intelligence).
 #: setup/main.py:443
 msgid "AI"
-msgstr ""
+msgstr "AI"
 
 #. Translators: This is the label of a tab in the setup tool.
 #. Here the user can set up some options related to speech
@@ -692,8 +691,6 @@ msgstr ""
 #. Translators: A combo box to select which emoji style
 #. should be used.
 #: setup/main.py:726
-#, fuzzy
-#| msgid "Emoji"
 msgid "Emoji style"
 msgstr "繪文字"
 
@@ -704,6 +701,8 @@ msgid ""
 "To select between colorful emoji (emoji style), monochrome emoji (text "
 "style), or no style preference."
 msgstr ""
+"可在彩色表情符號（表情符號樣式）、單色表情符號（文字樣式）或無特定樣式之間進"
+"行選擇。"
 
 #. Translators: This option is to use fully-qualified emoji
 #. sequences to request “Emoji style”, i.e.  typically colored.
@@ -724,7 +723,7 @@ msgstr "文字"
 #. the emoji in the Unicode emoji data files.
 #: setup/main.py:750
 msgid "No style"
-msgstr ""
+msgstr "無樣式"
 
 #: setup/main.py:778
 msgid ""
@@ -873,7 +872,7 @@ msgstr ""
 #. by pressing space.
 #: setup/main.py:943
 msgid "Show final form while typing"
-msgstr ""
+msgstr "輸入時顯示最終形式"
 
 #. Translators: Tooltip for the checkbox for whether to
 #. show the final form while typing, i.e. show the text as
@@ -883,7 +882,7 @@ msgstr ""
 msgid ""
 "Show the text as it would appear if you ended the composition now by "
 "pressing Space."
-msgstr ""
+msgstr "顯示若現在按下空格鍵結束編寫，文字將呈現的樣貌。"
 
 #. Translators: Whether the use of an IBus keymap is
 #. forced while Typing Booster is active
@@ -909,6 +908,8 @@ msgid ""
 "The ibus keymap to use when forcing an IBus keymap while Typing Booster is "
 "active."
 msgstr ""
+"當 Typing Booster 處於啟用狀態時，強制使用該 IBus 鍵盤佈局所對應的 IBus 鍵盤"
+"佈局。"
 
 #. Translators: “English” is used here to indicate
 #. variants of IBus keymaps producing ASCII
@@ -1062,14 +1063,12 @@ msgstr "安裝已設定但未安裝的字典"
 #. Translators: A button used to download
 #. missing dictionaries and update existing ones.
 #: setup/main.py:1252
-#, fuzzy
-#| msgid "Add dictionary"
 msgid "Download dictionaries"
-msgstr "新增字典"
+msgstr "下載字典"
 
 #: setup/main.py:1253
 msgid "Download missing dictionaries and update existing ones"
-msgstr ""
+msgstr "下載缺失的字典並更新現有的字典"
 
 #. Translators: Tooltip for a button used to set the list of
 #. dictionaries to the default for the current locale.
@@ -1229,11 +1228,11 @@ msgstr ""
 #. list.
 #: setup/main.py:1665
 msgid "Show raw input"
-msgstr ""
+msgstr "顯示原始輸入內容"
 
 #: setup/main.py:1667
 msgid "Showing the raw input may be helpful for transliterating input methods."
-msgstr ""
+msgstr "顯示原始輸入內容，對於音譯輸入法而言可能有所幫助。"
 
 #. Translators: A value of the combobox to choose whether to
 #. show the raw input in the auxiliary text.  The auxiliary
@@ -1249,7 +1248,7 @@ msgstr "永不"
 #. candidate list.
 #: setup/main.py:1681
 msgid "When there are candidates"
-msgstr ""
+msgstr "當有候選字時"
 
 #. Translators: A value of the combobox to choose whether to
 #. show the raw input in the auxiliary text.  The auxiliary
@@ -1444,34 +1443,24 @@ msgstr "您可以在此指定撰寫預覽要使用的顏色。"
 #. Translators: A checkbox where one can choose whether a
 #. custom color is used for the m17n preedit.
 #: setup/main.py:2027
-#, fuzzy
-#| msgid "Use color for compose preview"
 msgid "Use color for m17n preedit"
-msgstr "使用顏色編寫預覽"
+msgstr "在 m17n 預編輯中使用顏色"
 
 #: setup/main.py:2029
-#, fuzzy
-#| msgid ""
-#| "Here you can choose whether a custom color is used for the compose "
-#| "preview."
 msgid ""
 "Here you can choose whether a custom color is used for the m17n preedit."
-msgstr "您可以在此選擇是否在撰寫預覽中使用自訂顏色。"
+msgstr "在此處，您可以選擇是否在 m17n 預編輯中使用自訂顏色。"
 
 #. Translators: Used in the title bar of the colour chooser
 #. dialog window where one can choose a custom colour for
 #. the m17n preedit.
 #: setup/main.py:2053
-#, fuzzy
-#| msgid "Choose color for compose preview"
 msgid "Choose color for m17n preedit"
-msgstr "為撰寫預覽選擇顏色"
+msgstr "為 m17n 預編輯選擇顏色"
 
 #: setup/main.py:2055
-#, fuzzy
-#| msgid "Here you can specify which color to use for the compose preview."
 msgid "Here you can specify which color to use for the m17n preedit."
-msgstr "您可以在此指定撰寫預覽要使用的顏色。"
+msgstr "您可以在這裡指定 m17n 預編輯應使用哪種顏色。"
 
 #. Translators: A checkbox where one can choose whether a
 #. custom color is used for suggestions coming from the
@@ -1574,18 +1563,13 @@ msgid ""
 msgstr "在這裡，您可以選擇是否為查詢表中來自使用者資料庫的候選字使用標籤。"
 
 #: setup/main.py:2232
-#, fuzzy
-#| msgid ""
-#| "Here you can specify which color to use for candidates in the lookup "
-#| "table which come from the user database. This setting only has an effect "
-#| "if the use of color for candidates from the user database is enabled."
 msgid ""
 "Here you can specify which label to use for candidates in the lookup table "
 "which come from the user database. This setting only has an effect if the "
 "use of a label for candidates from the user database is enabled."
 msgstr ""
-"您可以在此指定對來自使用者資料庫的候選字使用哪種顏色。只有啟用了對來自使用者"
-"資料庫的候選字使用顏色時，此設定才會生效。"
+"在此處，您可以指定對於來自使用者資料庫的候選人，應在查閱表中使用哪個標籤。此"
+"設定僅在已啟用對來自使用者資料庫的候選人使用標籤的功能時，才會生效。"
 
 #. Translators: A checkbox where one can choose whether a
 #. label is used to mark suggestions coming from spellchecking
@@ -1601,18 +1585,13 @@ msgid ""
 msgstr "在這裡，您可以選擇是否為查詢表中來自拼字檢查的候選字使用標籤。"
 
 #: setup/main.py:2267
-#, fuzzy
-#| msgid ""
-#| "Here you can specify which color to use for candidates in the lookup "
-#| "table which come from spellchecking. This setting only has an effect if "
-#| "the use of color for candidates from spellchecking is enabled."
 msgid ""
 "Here you can specify which label to use for candidates in the lookup table "
 "which come from spellchecking. This setting only has an effect if the use of "
 "a label for candidates from spellchecking is enabled."
 msgstr ""
-"您可以在此指定在查詢表中來自拼字檢查的候選字使用何種顏色。只有當啟用了對來自"
-"拼字檢查的候選字使用顏色時，此設定才會生效。"
+"在此處，您可以指定對於來自拼寫檢查的候選詞，應在查閱表中使用哪個標籤。此設定"
+"僅在已啟用「為來自拼寫檢查的候選詞使用標籤」功能時才生效。"
 
 #. Translators: A checkbox where one can choose whether a
 #. label is used to mark suggestions coming from a
@@ -1628,18 +1607,13 @@ msgid ""
 msgstr "在這裡，您可以選擇是否為查詢表中來自字典的候選字使用標籤。"
 
 #: setup/main.py:2302
-#, fuzzy
-#| msgid ""
-#| "Here you can specify which color to use for candidates in the lookup "
-#| "table which come from a dictionary. This setting only has an effect if "
-#| "the use of color for candidates from a dictionary is enabled."
 msgid ""
 "Here you can specify which label to use for candidates in the lookup table "
 "which come from a dictionary. This setting only has an effect if the use of "
 "a label for candidates from a dictionary is enabled."
 msgstr ""
-"您可以在此指定對查詢表中來自字典的候選字使用何種顏色。此設定只有在來自字典的"
-"候選字使用顏色的功能啟用時才會生效。"
+"在此處，您可以指定對於來自字典的查閱表候選項應使用哪個標籤。此設定僅在已啟用"
+"「對來自字典的候選項使用標籤」功能時才生效。"
 
 #. Translators: A checkbox where one can choose whether a
 #. flags are added to mark suggestions coming from a
@@ -1668,18 +1642,14 @@ msgstr "您可以在此選擇是否使用標籤來指示 ibus-typing-booster 是
 
 #. Translators: Tooltip for an entry
 #: setup/main.py:2354
-#, fuzzy
-#| msgid ""
-#| "Here you can choose whether a label is used to indicate when ibus-typing-"
-#| "booster is busy."
 msgid ""
 "Here you can specify which label is used to indicate when ibus-typing-"
 "booster is busy."
-msgstr "您可以在此選擇是否使用標籤來指示 ibus-typing-booster 是否忙碌。"
+msgstr "在此處，您可以指定用於標示 ibus-typing-booster 是否處於忙碌狀態的標籤。"
 
 #: setup/main.py:2372
 msgid "Symbol for \"enabled\" mode"
-msgstr ""
+msgstr "「啟用」模式的圖示"
 
 #. Translators: Tooltip for 'Symbol for "enabled" mode'
 #: setup/main.py:2375 setup/main.py:2382
@@ -1687,10 +1657,12 @@ msgid ""
 "The symbol displayed when Typing Booster is active (transliterating input, "
 "suggesting completions, spellchecking, etc.)."
 msgstr ""
+"當「輸入增強器」處於啟用狀態時（進行轉寫、提供建議、拼寫檢查等）所顯示的圖示"
+"。"
 
 #: setup/main.py:2401
 msgid "Symbol for \"disabled\" (Direct Input) mode"
-msgstr ""
+msgstr "「停用」（直接輸入）模式的圖示"
 
 #. Translators: Tooltip for 'Symbol for "disabled" (Direct
 #. Input) mode'
@@ -1698,14 +1670,14 @@ msgstr ""
 msgid ""
 "The symbol displayed when Typing Booster is disabled (input is passed "
 "through directly without processing)."
-msgstr ""
+msgstr "當「輸入增強器」停用時顯示的符號（輸入內容將直接傳送，不會經過處理）。"
 
 #. Translators: Checkbox to enable the AI (Artificial
 #. Intelligence) chat feature using ollama or ramalama
 #. servers.
 #: setup/main.py:2450
 msgid "Enable AI chat"
-msgstr ""
+msgstr "啟用 AI 聊天功能"
 
 #. Translators: Tooltip for “Enable AI chat”.
 #: setup/main.py:2453
@@ -1713,30 +1685,32 @@ msgid ""
 "Enable or disable AI chat globally. When disabled, all AI chat related "
 "features and keybindings are turned off."
 msgstr ""
+"全域啟用或停用 AI 聊天功能。停用後，所有與 AI 聊天相關的功能及鍵位設定均會被"
+"關閉。"
 
 #. Translators: The ollama or ramalama server to use for AI
 #. (Artificial Intelligence).
 #: setup/main.py:2465
 msgid "AI server:"
-msgstr ""
+msgstr "AI 伺服器："
 
 #. Translators: The connection status to the ollama or
 #. ramalama server used for AI (Artificial Intelligence).
 #: setup/main.py:2471
 msgid "Connection status to the AI server."
-msgstr ""
+msgstr "與 AI 伺服器的連線狀態。"
 
 #. Translators: “Model:” specifies the LLM (Large Language
 #. Model) to be used with ollama or ramalama.
 #: setup/main.py:2486
 msgid "Model:"
-msgstr "型號："
+msgstr "模型："
 
 #. Translators: The limit of how many past messages are
 #. sent to the AI for context.
 #: setup/main.py:2512
 msgid "Message history limit:"
-msgstr ""
+msgstr "訊息記錄上限："
 
 #. Translators: This is the AI system message field to set
 #. the implicit context for AI chats. For example it could
@@ -1745,7 +1719,7 @@ msgstr ""
 #. assistant. Respond concisely.”
 #: setup/main.py:2541
 msgid "AI system message:"
-msgstr ""
+msgstr "AI 系統訊息："
 
 #. Translators: Tooltip explaining the AI system message
 #. field to set the implicit context for AI chats. For
@@ -1754,7 +1728,7 @@ msgstr ""
 #. assistant. Respond concisely.”
 #: setup/main.py:2550
 msgid "System prompt that guides how the AI responds."
-msgstr ""
+msgstr "引導 AI 如何回應的系統提示。"
 
 #. Translators:
 #: setup/main.py:2587 setup/main.py:3818
@@ -1810,10 +1784,8 @@ msgid "Move an autosetting down"
 msgstr "向下移動自動設定"
 
 #: setup/main.py:2694
-#, fuzzy
-#| msgid "Set all to default"
 msgid "Set all autosettings to default"
-msgstr "全部設定為預設值"
+msgstr "將所有自動設定重設為預設值"
 
 #: setup/main.py:2959
 msgid "Spell checking"
@@ -1898,12 +1870,8 @@ msgstr "您真的要將所有指令的按鍵綁定設定為預設值？"
 #. This cannot be reversed so the user
 #. should be really sure he wants to do that.
 #: setup/main.py:5530
-#, fuzzy
-#| msgid ""
-#| "Do you really want to set the key bindings for all commands to their "
-#| "defaults?"
 msgid "Do you really want to set all autosettings to their defaults?"
-msgstr "您真的要將所有指令的按鍵綁定設定為預設值？"
+msgstr "您真的要將所有自動設定恢復為預設值嗎？"
 
 #: setup/main.py:5551
 #, python-format
