@@ -140,7 +140,10 @@ class ItbTestCase(unittest.TestCase):
         # Avoid failing test cases because of stuff in the users '~/.XCompose' file.
         cls._orig_xcomposefile = os.environ.pop('XCOMPOSEFILE', None)
         os.environ['XCOMPOSEFILE'] = os.path.join(cls._tempdir.name, 'XCompose')
-        shutil.copy('XCompose', cls._tempdir.name)
+        shutil.copy(
+            os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                         'XCompose'),
+            cls._tempdir.name)
         # List contents of Temporary directory used for m17n files and XCompose:
         m17n_dir_files = [os.path.join(cls._m17ndir, name)
                           for name in os.listdir(cls._m17ndir)]
