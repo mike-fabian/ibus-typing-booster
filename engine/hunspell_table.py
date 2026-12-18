@@ -6684,7 +6684,7 @@ class TypingBoosterEngine(IBus.Engine):
 
     def get_lookup_table_orientation(self) -> int:
         '''Returns the current orientation of the lookup table'''
-        return self._lookup_table_orientation
+        return int(self._lookup_table_orientation)
 
     def set_preedit_underline(
             self,
