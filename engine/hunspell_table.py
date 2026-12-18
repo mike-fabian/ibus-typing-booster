@@ -3893,9 +3893,12 @@ class TypingBoosterEngine(IBus.Engine):
             return False
         if self.is_empty():
             return False
-        if mode in ('next', 'previous'):
+        if mode == 'next':
             self._current_case_mode = self._case_modes[
-                self._current_case_mode][mode]
+                self._current_case_mode]['next']
+        elif mode == 'previous':
+            self._current_case_mode = self._case_modes[
+                self._current_case_mode]['previous']
         else:
             self._current_case_mode = mode
         if (not self._candidates
