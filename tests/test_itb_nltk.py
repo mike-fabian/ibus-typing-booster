@@ -41,10 +41,11 @@ class ItbNltkTestCase(unittest.TestCase):
     def test_import_with_regex_version1(self) -> None:
         # The engine sets regex.VERSION1 as the default before it
         # imports itb_nltk. Use a new process because nltk might already
-        # have been imported here by another test:
+        # have been imported here by another test. Pass on
+        # sys.path because the installed tests find the engine there:
         code = '''
 import sys
-sys.path.insert(0, sys.argv[1])
+sys.path[:0] = sys.argv[1:]
 import regex
 regex.DEFAULT_VERSION = regex.VERSION1
 try:
@@ -55,7 +56,7 @@ assert 'nltk' in sys.modules
 assert regex.DEFAULT_VERSION == regex.VERSION1
 '''
         result = subprocess.run(
-            [sys.executable, '-c', code, ENGINE_PATH],
+            [sys.executable, '-c', code, ENGINE_PATH, *sys.path],
             capture_output=True, text=True, check=False)
         self.assertEqual(0, result.returncode, result.stderr)
 

@@ -39,7 +39,7 @@ try:
 except ImportError:
     import nltk  # type: ignore[import-untyped]
 else:
-    # nltk >= 3.10 compiles its patterns with the “regex” module when it
+    # nltk >= 3.10.4 compiles its patterns with the “regex” module when it
     # is imported. Some of them are not valid with regex.VERSION1, which
     # the engine sets as the default, so import nltk with the original
     # default. See:
