@@ -34,7 +34,22 @@ it using:
 
 import sys
 
-import nltk  # type: ignore[import-untyped]
+try:
+    import regex  # type: ignore[import-untyped]
+except ImportError:
+    import nltk  # type: ignore[import-untyped]
+else:
+    # nltk >= 3.10 compiles its patterns with the “regex” module when it
+    # is imported. Some of them are not valid with regex.VERSION1, which
+    # the engine sets as the default, so import nltk with the original
+    # default. See:
+    # https://github.com/mike-fabian/ibus-typing-booster/issues/954
+    _regex_default_version = regex.DEFAULT_VERSION
+    regex.DEFAULT_VERSION = regex.VERSION0  # ty: ignore[invalid-assignment]
+    try:
+        import nltk
+    finally:
+        regex.DEFAULT_VERSION = _regex_default_version
 
 
 def synonyms(word: str, keep_original: bool = True) -> list[str]:

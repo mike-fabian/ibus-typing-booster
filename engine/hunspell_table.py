@@ -94,7 +94,7 @@ itb_nltk: Optional[ModuleType]
 try:
     import itb_nltk as _itb_nltk
     itb_nltk = _itb_nltk
-except (ImportError, LookupError, ValueError):
+except Exception:  # pylint: disable=broad-exception-caught  # noqa: BLE001  # intentionally broad: disable feature on any failure
     itb_nltk = None
 
 if TYPE_CHECKING:
