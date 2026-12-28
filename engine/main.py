@@ -29,6 +29,7 @@ import sys
 import types
 from signal import SIGINT, SIGTERM, signal
 from typing import Any, Optional, Union
+from typing import TYPE_CHECKING
 
 # pylint: disable=wrong-import-position
 from gi import require_version
@@ -41,6 +42,8 @@ from gi.repository import GLib  # type: ignore
 # pylint: enable=wrong-import-position
 import itb_util_core
 import itb_version
+if TYPE_CHECKING:
+    import factory  # noqa: TC004
 
 LOGGER = logging.getLogger('ibus-typing-booster')
 
@@ -133,24 +136,6 @@ if _ARGS.profile:
 
 if _ARGS.xml:
     from xml.etree.ElementTree import Element, SubElement, tostring
-else:
-    # Avoid importing factory when the --xml option is used because
-    # factory imports other stuff which imports Gtk and that needs a
-    # display.
-    #
-    # But by moving the import of factory here, it is possible to
-    # use the --xml option in an environment where there is no
-    # display without getting an error message like this:
-    #
-    #    $ env -u DISPLAY python3 main.py --xml
-    #    Unable to init server: Could not connect: Connection refused
-    #
-    # The --xml option is used by “ibus write-cache” which is used
-    # during rpm updates and then there is often no display and
-    # the above error message appears.
-    #
-    # See: https://bugzilla.redhat.com/show_bug.cgi?id=1711646
-    import factory
 
 class IMApp:
     '''Input method application class'''
@@ -499,6 +484,24 @@ def main() -> None:
     log_handler.setFormatter(log_formatter)
     LOGGER.setLevel(logging.DEBUG)
     LOGGER.addHandler(log_handler)
+    # Avoid importing factory when the --xml option is used because
+    # factory imports other stuff which imports Gtk and that needs a
+    # display.
+    #
+    # But by moving the import of factory here, it is possible to
+    # use the --xml option in an environment where there is no
+    # display without getting an error message like this:
+    #
+    #    $ env -u DISPLAY python3 main.py --xml
+    #    Unable to init server: Could not connect: Connection refused
+    #
+    # The --xml option is used by “ibus write-cache” which is used
+    # during rpm updates and then there is often no display and
+    # the above error message appears.
+    #
+    # See: https://bugzilla.redhat.com/show_bug.cgi?id=1711646
+    global factory  # pylint: disable=global-statement
+    import factory  # pylint: disable=import-outside-toplevel
     LOGGER.info('********** STARTING **********')
     itb_util_core.set_program_name('ibus-engine-tb')
     if _ARGS.daemon:
