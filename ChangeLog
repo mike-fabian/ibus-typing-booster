@@ -1,4 +1,8 @@
 * Author: Mike FABIAN <mfabian@redhat.com>
+* 28 Dez 2026 Release 2.31.8
+* Import nltk with the default regex version (Resolves: https://github.com/mike-fabian/ibus-typing-booster/issues/954)
+
+* Author: Mike FABIAN <mfabian@redhat.com>
 * 18 Dez 2026 Release 2.31.7
 * Locate the test XCompose file relative to the test file, so the installed tests work with gnome-desktop-testing-runner, which runs each test in an empty temporary directory (by Zoltan Balogh <zbalogh@suse.com>)
 * Update emoji annotations from CLDR
