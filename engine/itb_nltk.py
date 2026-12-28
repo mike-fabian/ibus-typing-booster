@@ -45,7 +45,7 @@ else:
     # default. See:
     # https://github.com/mike-fabian/ibus-typing-booster/issues/954
     _regex_default_version = regex.DEFAULT_VERSION
-    regex.DEFAULT_VERSION = regex.VERSION0  # ty: ignore[invalid-assignment]
+    regex.DEFAULT_VERSION = regex.VERSION0  # ty: ignore[invalid-assignment, unused-ignore-comment]
     try:
         import nltk
     finally:
