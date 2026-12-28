@@ -52,8 +52,11 @@ try:
     import itb_nltk
 except LookupError:
     pass # The wordnet corpus is not installed
-assert 'nltk' in sys.modules
-assert regex.DEFAULT_VERSION == regex.VERSION1
+if 'nltk' not in sys.modules:
+    raise AssertionError('nltk was not imported')
+if regex.DEFAULT_VERSION != regex.VERSION1:
+    raise AssertionError(
+        f'regex.DEFAULT_VERSION was not restored: {regex.DEFAULT_VERSION!r}')
 '''
         result = subprocess.run(
             [sys.executable, '-c', code, ENGINE_PATH, *sys.path],
