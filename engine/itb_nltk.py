@@ -31,7 +31,7 @@ it using:
     nltk.download()
 
 '''
-
+import logging
 import sys
 
 try:
@@ -51,6 +51,12 @@ else:
     finally:
         regex.DEFAULT_VERSION = _regex_default_version
 
+LOGGER = logging.getLogger('ibus-typing-booster.itb_nltk')
+
+if __name__ == "__main__":
+    LOG_HANDLER = logging.StreamHandler(stream=sys.stderr)
+    LOGGER.setLevel(logging.DEBUG)
+    LOGGER.addHandler(LOG_HANDLER)
 
 def synonyms(word: str, keep_original: bool = True) -> list[str]:
     '''List synonyms for word
@@ -170,11 +176,17 @@ def _init() -> None:
     try:
         nltk.corpus.wordnet.synsets('car')
     except LookupError as error:
-        print(f'{error.__class__.__name__}: {error}')
+        LOGGER.info(
+            'nltk wordnet corpus not available (%s); '
+            'the nltk-based features are disabled. '
+            'To enable them, run: python3 -c '
+            '"import nltk; nltk.download(\'wordnet\')"',
+            error.__class__.__name__)
         raise LookupError from error
     except Exception as error:
-        print(f'Unexpected error: {error.__class__.__name__}: {error} '
-              f'{sys.exc_info()[0]}')
+        LOGGER.warning(
+            'Unexpected error while initializing nltk: %s: %s',
+            error.__class__.__name__, error, exc_info=True)
         raise
 
 def _del() -> None:
