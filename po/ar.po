@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://github.com/mike-fabian/ibus-typing-booster/"
 "issues\n"
-"POT-Creation-Date: 2026-11-11 01:46+0100\n"
+"POT-Creation-Date: 2026-12-27 04:56+0100\n"
 "PO-Revision-Date: 2025-04-25 17:40+0000\n"
 "Last-Translator: joo es <johndevand@tutanota.com>\n"
 "Language-Team: Arabic <https://translate.fedoraproject.org/projects/ibus-"
@@ -162,21 +162,21 @@ msgstr "وضع النظام الافتراضي"
 msgid "Set Font"
 msgstr "اختر الخط"
 
-#: engine/hunspell_table.py:1045 engine/hunspell_table.py:1079
-#: engine/hunspell_table.py:1100
+#: engine/hunspell_table.py:1051 engine/hunspell_table.py:1085
+#: engine/hunspell_table.py:1106
 msgid "Off"
 msgstr "إيقاف التشغيل"
 
-#: engine/hunspell_table.py:1050 engine/hunspell_table.py:1084
-#: engine/hunspell_table.py:1105
+#: engine/hunspell_table.py:1056 engine/hunspell_table.py:1090
+#: engine/hunspell_table.py:1111
 msgid "On"
 msgstr "تشغيل"
 
-#: engine/hunspell_table.py:1069
+#: engine/hunspell_table.py:1075
 msgid "Input mode"
 msgstr "وضع الإدخال"
 
-#: engine/hunspell_table.py:1070
+#: engine/hunspell_table.py:1076
 msgid "Here you can switch ibus-typing-booster on or off."
 msgstr "هنا يمكنك تشغيل وإيقاف ibus-typing-booster."
 
@@ -187,7 +187,7 @@ msgstr "هنا يمكنك تشغيل وإيقاف ibus-typing-booster."
 #. symbols (€₹₺…), braille patterns (⠥⠩…), and many other
 #. symbols. These are technically not emoji but
 #. nevertheless useful symbols.
-#: engine/hunspell_table.py:1089 engine/hunspell_table.py:1091
+#: engine/hunspell_table.py:1095 engine/hunspell_table.py:1097
 #: setup/main.py:705
 msgid "Unicode symbols and emoji predictions"
 msgstr "تنبؤات رموز وإيموجي اليونيكود"
@@ -199,57 +199,57 @@ msgstr "تنبؤات رموز وإيموجي اليونيكود"
 #. should use this option sparingly. Only if one wants to
 #. avoid saving secret user input to disk it might make
 #. sense to use this option temporarily.
-#: engine/hunspell_table.py:1110 engine/hunspell_table.py:1111
+#: engine/hunspell_table.py:1116 engine/hunspell_table.py:1117
 #: setup/main.py:776
 msgid "Off the record mode"
 msgstr "وضع عدم التسجيل"
 
-#: engine/hunspell_table.py:2619
+#: engine/hunspell_table.py:2625
 msgid "Highest priority dictionary"
 msgstr "القاموس الأعلى أولوية"
 
-#: engine/hunspell_table.py:2620
+#: engine/hunspell_table.py:2626
 msgid "Choose highest priority dictionary"
 msgstr "اختر القاموس الأعلى أولوية"
 
-#: engine/hunspell_table.py:2649
+#: engine/hunspell_table.py:2655
 msgid "Preedit input method"
 msgstr "طريقة إدخال التحرير المبدأي"
 
-#: engine/hunspell_table.py:2650
+#: engine/hunspell_table.py:2656
 msgid "Switch preedit input method"
 msgstr "بدّل طريقة إدخال التحرير المبدأي"
 
-#: engine/hunspell_table.py:3021
+#: engine/hunspell_table.py:3027
 msgid "Setup"
 msgstr "الإعدادات"
 
-#: engine/hunspell_table.py:3024 setup/main.py:168
+#: engine/hunspell_table.py:3030 setup/main.py:168
 msgid "Preferences for ibus-typing-booster"
 msgstr "تفضيلات معزز ibus للكتابة"
 
-#: engine/hunspell_table.py:7262
+#: engine/hunspell_table.py:7271
 msgid "Failed to import Google speech-to-text."
 msgstr "فشل استيراد محرك غوغل لتحويل الحديث لنصوص."
 
-#: engine/hunspell_table.py:7265
+#: engine/hunspell_table.py:7274
 msgid "Failed to import pyaudio."
 msgstr "فشل استيراد pyaudio."
 
-#: engine/hunspell_table.py:7270
+#: engine/hunspell_table.py:7279
 msgid "No supported language for speech recognition."
 msgstr "لا توجد لغة مدعومة للتعرف على الكلام."
 
-#: engine/hunspell_table.py:7274
+#: engine/hunspell_table.py:7283
 #, python-format
 msgid "“Google application credentials” file “%s” not found."
 msgstr "ملف اعتماد تطبيقات غوغل %s غير موجود."
 
-#: engine/hunspell_table.py:7285
+#: engine/hunspell_table.py:7294
 msgid "Failed to init Google speech-to-text. See debug.log."
 msgstr "فشل بدء محرك غوغل لتحويل الكلام لنصوص. طالع السجل debug.log."
 
-#: engine/hunspell_table.py:7392
+#: engine/hunspell_table.py:7401
 msgid "Google speech-to-text error. See debug.log."
 msgstr "وقع خطأ في محرك غوغل لتحويل الكام لنصوص. طالع السجل debug.log."
 

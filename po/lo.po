@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://github.com/mike-fabian/ibus-typing-booster/"
 "issues\n"
-"POT-Creation-Date: 2026-11-11 01:46+0100\n"
+"POT-Creation-Date: 2026-12-27 04:56+0100\n"
 "PO-Revision-Date: 2026-05-11 08:07+0000\n"
 "Last-Translator: Bone NI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://translate.fedoraproject.org/projects/ibus-typing-"
@@ -157,21 +157,21 @@ msgstr "ຄ່າເລີ່ມຕົ້ນຂອງລະບົບ"
 msgid "Set Font"
 msgstr "ຕັ້ງຄ່າຟອນ"
 
-#: engine/hunspell_table.py:1045 engine/hunspell_table.py:1079
-#: engine/hunspell_table.py:1100
+#: engine/hunspell_table.py:1051 engine/hunspell_table.py:1085
+#: engine/hunspell_table.py:1106
 msgid "Off"
 msgstr "ປິດ"
 
-#: engine/hunspell_table.py:1050 engine/hunspell_table.py:1084
-#: engine/hunspell_table.py:1105
+#: engine/hunspell_table.py:1056 engine/hunspell_table.py:1090
+#: engine/hunspell_table.py:1111
 msgid "On"
 msgstr "ເປີດ"
 
-#: engine/hunspell_table.py:1069
+#: engine/hunspell_table.py:1075
 msgid "Input mode"
 msgstr "ໂໝດການພິມ"
 
-#: engine/hunspell_table.py:1070
+#: engine/hunspell_table.py:1076
 msgid "Here you can switch ibus-typing-booster on or off."
 msgstr "ທ່ານສາມາດ ເປີດ ຫຼື ປິດ ibus-typing-booster ໄດ້ທີ່ນີ້."
 
@@ -182,7 +182,7 @@ msgstr "ທ່ານສາມາດ ເປີດ ຫຼື ປິດ ibus-typing
 #. symbols (€₹₺…), braille patterns (⠥⠩…), and many other
 #. symbols. These are technically not emoji but
 #. nevertheless useful symbols.
-#: engine/hunspell_table.py:1089 engine/hunspell_table.py:1091
+#: engine/hunspell_table.py:1095 engine/hunspell_table.py:1097
 #: setup/main.py:705
 msgid "Unicode symbols and emoji predictions"
 msgstr "ການຄາດເດົາສັນຍະລັກຢູນິໂຄດ ແລະ ອີໂມຈິ"
@@ -194,57 +194,57 @@ msgstr "ການຄາດເດົາສັນຍະລັກຢູນິໂຄ
 #. should use this option sparingly. Only if one wants to
 #. avoid saving secret user input to disk it might make
 #. sense to use this option temporarily.
-#: engine/hunspell_table.py:1110 engine/hunspell_table.py:1111
+#: engine/hunspell_table.py:1116 engine/hunspell_table.py:1117
 #: setup/main.py:776
 msgid "Off the record mode"
 msgstr "ໂໝດບໍ່ບັນທຶກປະຫວັດ"
 
-#: engine/hunspell_table.py:2619
+#: engine/hunspell_table.py:2625
 msgid "Highest priority dictionary"
 msgstr "ວັດຈະນານຸກົມທີ່ມີລຳດັບຄວາມສຳຄັນສູງສຸດ"
 
-#: engine/hunspell_table.py:2620
+#: engine/hunspell_table.py:2626
 msgid "Choose highest priority dictionary"
 msgstr "ເລືອກວັດຈະນານຸກົມທີ່ມີລຳດັບຄວາມສຳຄັນສູງສຸດ"
 
-#: engine/hunspell_table.py:2649
+#: engine/hunspell_table.py:2655
 msgid "Preedit input method"
 msgstr "ວິທີການພິມແບບແກ້ໄຂກ່ອນສົ່ງ"
 
-#: engine/hunspell_table.py:2650
+#: engine/hunspell_table.py:2656
 msgid "Switch preedit input method"
 msgstr "ປ່ຽນວິທີການພິມແບບແກ້ໄຂກ່ອນສົ່ງ"
 
-#: engine/hunspell_table.py:3021
+#: engine/hunspell_table.py:3027
 msgid "Setup"
 msgstr "ຕິດຕັ້ງ/ຕັ້ງຄ່າ"
 
-#: engine/hunspell_table.py:3024 setup/main.py:168
+#: engine/hunspell_table.py:3030 setup/main.py:168
 msgid "Preferences for ibus-typing-booster"
 msgstr "ການຕັ້ງຄ່າສຳລັບ ibus-typing-booster"
 
-#: engine/hunspell_table.py:7262
+#: engine/hunspell_table.py:7271
 msgid "Failed to import Google speech-to-text."
 msgstr "ບໍ່ສາມາດນຳເຂົ້າ Google speech-to-text ໄດ້."
 
-#: engine/hunspell_table.py:7265
+#: engine/hunspell_table.py:7274
 msgid "Failed to import pyaudio."
 msgstr "ບໍ່ສາມາດນຳເຂົ້າ pyaudio ໄດ້."
 
-#: engine/hunspell_table.py:7270
+#: engine/hunspell_table.py:7279
 msgid "No supported language for speech recognition."
 msgstr "ບໍ່ມີພາສາທີ່ຮອງຮັບສຳລັບການຈົດຈຳສຽງ."
 
-#: engine/hunspell_table.py:7274
+#: engine/hunspell_table.py:7283
 #, python-format
 msgid "“Google application credentials” file “%s” not found."
 msgstr "ບໍ່ພົບໄຟລ໌ “Google application credentials” “%s”."
 
-#: engine/hunspell_table.py:7285
+#: engine/hunspell_table.py:7294
 msgid "Failed to init Google speech-to-text. See debug.log."
 msgstr "ບໍ່ສາມາດເລີ່ມຕົ້ນ Google speech-to-text ໄດ້. ເບິ່ງລາຍລະອຽດໃນ debug.log."
 
-#: engine/hunspell_table.py:7392
+#: engine/hunspell_table.py:7401
 msgid "Google speech-to-text error. See debug.log."
 msgstr "ເກີດຂໍ້ຜິດພາດ Google speech-to-text. ເບິ່ງລາຍລະອຽດໃນ debug.log."
 
