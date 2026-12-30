@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://github.com/mike-fabian/ibus-typing-booster/"
 "issues\n"
-"POT-Creation-Date: 2026-11-11 01:46+0100\n"
+"POT-Creation-Date: 2026-12-27 04:56+0100\n"
 "PO-Revision-Date: 2026-08-27 11:27+0000\n"
 "Last-Translator: Mike FABIAN <mfabian@redhat.com>\n"
 "Language-Team: Catalan <https://translate.fedoraproject.org/projects/ibus-"
@@ -159,21 +159,21 @@ msgstr "Valor per defecte de sistema"
 msgid "Set Font"
 msgstr "Estableix el tipus de lletra"
 
-#: engine/hunspell_table.py:1045 engine/hunspell_table.py:1079
-#: engine/hunspell_table.py:1100
+#: engine/hunspell_table.py:1051 engine/hunspell_table.py:1085
+#: engine/hunspell_table.py:1106
 msgid "Off"
 msgstr "Desactivat"
 
-#: engine/hunspell_table.py:1050 engine/hunspell_table.py:1084
-#: engine/hunspell_table.py:1105
+#: engine/hunspell_table.py:1056 engine/hunspell_table.py:1090
+#: engine/hunspell_table.py:1111
 msgid "On"
 msgstr "Activat"
 
-#: engine/hunspell_table.py:1069
+#: engine/hunspell_table.py:1075
 msgid "Input mode"
 msgstr "Mode d’entrada"
 
-#: engine/hunspell_table.py:1070
+#: engine/hunspell_table.py:1076
 msgid "Here you can switch ibus-typing-booster on or off."
 msgstr "Aquí podeu activar o desactivar l'ibus-typing-booster."
 
@@ -184,7 +184,7 @@ msgstr "Aquí podeu activar o desactivar l'ibus-typing-booster."
 #. symbols (€₹₺…), braille patterns (⠥⠩…), and many other
 #. symbols. These are technically not emoji but
 #. nevertheless useful symbols.
-#: engine/hunspell_table.py:1089 engine/hunspell_table.py:1091
+#: engine/hunspell_table.py:1095 engine/hunspell_table.py:1097
 #: setup/main.py:705
 msgid "Unicode symbols and emoji predictions"
 msgstr "Prediccions d’emojis i símbols del Unicode"
@@ -196,59 +196,59 @@ msgstr "Prediccions d’emojis i símbols del Unicode"
 #. should use this option sparingly. Only if one wants to
 #. avoid saving secret user input to disk it might make
 #. sense to use this option temporarily.
-#: engine/hunspell_table.py:1110 engine/hunspell_table.py:1111
+#: engine/hunspell_table.py:1116 engine/hunspell_table.py:1117
 #: setup/main.py:776
 msgid "Off the record mode"
 msgstr "Mode confidencial"
 
-#: engine/hunspell_table.py:2619
+#: engine/hunspell_table.py:2625
 msgid "Highest priority dictionary"
 msgstr "Diccionari prioritari"
 
-#: engine/hunspell_table.py:2620
+#: engine/hunspell_table.py:2626
 msgid "Choose highest priority dictionary"
 msgstr "Trieu el diccionari prioritari"
 
-#: engine/hunspell_table.py:2649
+#: engine/hunspell_table.py:2655
 msgid "Preedit input method"
 msgstr "Mètode d’entrada de preedició"
 
-#: engine/hunspell_table.py:2650
+#: engine/hunspell_table.py:2656
 msgid "Switch preedit input method"
 msgstr "Canvia el mètode d'entrada de preedició"
 
-#: engine/hunspell_table.py:3021
+#: engine/hunspell_table.py:3027
 msgid "Setup"
 msgstr "Configuració"
 
-#: engine/hunspell_table.py:3024 setup/main.py:168
+#: engine/hunspell_table.py:3030 setup/main.py:168
 msgid "Preferences for ibus-typing-booster"
 msgstr "Preferències de l’ibus-typing-booster"
 
-#: engine/hunspell_table.py:7262
+#: engine/hunspell_table.py:7271
 msgid "Failed to import Google speech-to-text."
 msgstr "Ha fallat la importació de la conversió de veu a text de Google."
 
-#: engine/hunspell_table.py:7265
+#: engine/hunspell_table.py:7274
 msgid "Failed to import pyaudio."
 msgstr "Ha fallat la importació del pyaudio."
 
-#: engine/hunspell_table.py:7270
+#: engine/hunspell_table.py:7279
 msgid "No supported language for speech recognition."
 msgstr "Cap llengua no és compatible amb el reconeixement de veu."
 
-#: engine/hunspell_table.py:7274
+#: engine/hunspell_table.py:7283
 #, python-format
 msgid "“Google application credentials” file “%s” not found."
 msgstr "No s’ha trobat el fitxer de «credencials d’aplicació de Google» «%s»."
 
-#: engine/hunspell_table.py:7285
+#: engine/hunspell_table.py:7294
 msgid "Failed to init Google speech-to-text. See debug.log."
 msgstr ""
 "Ha fallat la inicialització de la conversió de veu a text de Google. Vegeu "
 "debug.log."
 
-#: engine/hunspell_table.py:7392
+#: engine/hunspell_table.py:7401
 msgid "Google speech-to-text error. See debug.log."
 msgstr ""
 "S’ha produït un error amb la conversió de veu a text de Google. Vegeu "

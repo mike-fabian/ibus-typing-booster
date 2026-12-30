@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://github.com/mike-fabian/ibus-typing-booster/"
 "issues\n"
-"POT-Creation-Date: 2026-11-11 01:46+0100\n"
+"POT-Creation-Date: 2026-12-27 04:56+0100\n"
 "PO-Revision-Date: 2026-12-30 12:18+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/ibus-"
@@ -159,21 +159,21 @@ msgstr "Sistēmas noklusējums"
 msgid "Set Font"
 msgstr "Iestatīt fontu"
 
-#: engine/hunspell_table.py:1045 engine/hunspell_table.py:1079
-#: engine/hunspell_table.py:1100
+#: engine/hunspell_table.py:1051 engine/hunspell_table.py:1085
+#: engine/hunspell_table.py:1106
 msgid "Off"
 msgstr "Izslēgts"
 
-#: engine/hunspell_table.py:1050 engine/hunspell_table.py:1084
-#: engine/hunspell_table.py:1105
+#: engine/hunspell_table.py:1056 engine/hunspell_table.py:1090
+#: engine/hunspell_table.py:1111
 msgid "On"
 msgstr "Ieslēgts"
 
-#: engine/hunspell_table.py:1069
+#: engine/hunspell_table.py:1075
 msgid "Input mode"
 msgstr "Ievades režīms"
 
-#: engine/hunspell_table.py:1070
+#: engine/hunspell_table.py:1076
 msgid "Here you can switch ibus-typing-booster on or off."
 msgstr "Šeit varat ieslēgt vai izslēgt ibus-typing-booster."
 
@@ -184,7 +184,7 @@ msgstr "Šeit varat ieslēgt vai izslēgt ibus-typing-booster."
 #. symbols (€₹₺…), braille patterns (⠥⠩…), and many other
 #. symbols. These are technically not emoji but
 #. nevertheless useful symbols.
-#: engine/hunspell_table.py:1089 engine/hunspell_table.py:1091
+#: engine/hunspell_table.py:1095 engine/hunspell_table.py:1097
 #: setup/main.py:705
 msgid "Unicode symbols and emoji predictions"
 msgstr "Unicode simbolu un emocijzīmju prognozes"
@@ -196,57 +196,57 @@ msgstr "Unicode simbolu un emocijzīmju prognozes"
 #. should use this option sparingly. Only if one wants to
 #. avoid saving secret user input to disk it might make
 #. sense to use this option temporarily.
-#: engine/hunspell_table.py:1110 engine/hunspell_table.py:1111
+#: engine/hunspell_table.py:1116 engine/hunspell_table.py:1117
 #: setup/main.py:776
 msgid "Off the record mode"
 msgstr "Nereģistrēšanas režīms"
 
-#: engine/hunspell_table.py:2619
+#: engine/hunspell_table.py:2625
 msgid "Highest priority dictionary"
 msgstr "Augstākās prioritātes vārdnīca"
 
-#: engine/hunspell_table.py:2620
+#: engine/hunspell_table.py:2626
 msgid "Choose highest priority dictionary"
 msgstr "Izvēlēties augstākās prioritātes vārdnīcu"
 
-#: engine/hunspell_table.py:2649
+#: engine/hunspell_table.py:2655
 msgid "Preedit input method"
 msgstr "Pirmsrediģēšanas ievades metode"
 
-#: engine/hunspell_table.py:2650
+#: engine/hunspell_table.py:2656
 msgid "Switch preedit input method"
 msgstr "Pārslēgt pirmsrediģēšanas ievades metodi"
 
-#: engine/hunspell_table.py:3021
+#: engine/hunspell_table.py:3027
 msgid "Setup"
 msgstr "Iestatīšana"
 
-#: engine/hunspell_table.py:3024 setup/main.py:168
+#: engine/hunspell_table.py:3030 setup/main.py:168
 msgid "Preferences for ibus-typing-booster"
 msgstr "ibus-typing-booster iestatījumi"
 
-#: engine/hunspell_table.py:7262
+#: engine/hunspell_table.py:7271
 msgid "Failed to import Google speech-to-text."
 msgstr "Neizdevās importēt Google runas pārveidi tekstā."
 
-#: engine/hunspell_table.py:7265
+#: engine/hunspell_table.py:7274
 msgid "Failed to import pyaudio."
 msgstr "Neizdevās importēt pyaudio."
 
-#: engine/hunspell_table.py:7270
+#: engine/hunspell_table.py:7279
 msgid "No supported language for speech recognition."
 msgstr "Nav runas atpazīšanai atbalstītas valodas."
 
-#: engine/hunspell_table.py:7274
+#: engine/hunspell_table.py:7283
 #, python-format
 msgid "“Google application credentials” file “%s” not found."
 msgstr "„Google application credentials” datne „%s” nav atrasta."
 
-#: engine/hunspell_table.py:7285
+#: engine/hunspell_table.py:7294
 msgid "Failed to init Google speech-to-text. See debug.log."
 msgstr "Neizdevās inicializēt Google runas pārveidi tekstā. Skatiet debug.log."
 
-#: engine/hunspell_table.py:7392
+#: engine/hunspell_table.py:7401
 msgid "Google speech-to-text error. See debug.log."
 msgstr "Google runas pārveides tekstā kļūda. Skatiet debug.log."
 
@@ -990,11 +990,11 @@ msgstr ""
 "Šajā sarakstā esošās rakstzīmes liek automātiski apstiprināt "
 "pirmsrediģēšanas tekstu, pievienojot atstarpi.  Piemēram, ja „.” ir "
 "automātiskās apstiprināšanas rakstzīme, teikuma beigās atstarpe nav jāievada "
-"manuāli. Šo sarakstu var brīvi rediģēt, saprātīga vērtība varētu būt „.,;:?!)"
-"”. Sarakstam nevajadzētu pievienot rakstzīmes, kas vajadzīgas jūsu ievades "
-"metodei, piemēram, ja lietojat Latin-Pre (t-latn-pre), nebūtu prātīgi "
-"pievienot sarakstam „.”, jo tad nevarētu ievadīt „.s”, lai iegūtu „ṡ”. Šo "
-"funkciju var arī pilnībā atspējot, atstājot sarakstu tukšu (tas ir "
+"manuāli. Šo sarakstu var brīvi rediģēt, saprātīga vērtība varētu būt "
+"„.,;:?!)”. Sarakstam nevajadzētu pievienot rakstzīmes, kas vajadzīgas jūsu "
+"ievades metodei, piemēram, ja lietojat Latin-Pre (t-latn-pre), nebūtu "
+"prātīgi pievienot sarakstam „.”, jo tad nevarētu ievadīt „.s”, lai iegūtu "
+"„ṡ”. Šo funkciju var arī pilnībā atspējot, atstājot sarakstu tukšu (tas ir "
 "noklusējums)."
 
 #. Translators: Show no suggestions when less than this
