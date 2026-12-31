@@ -4331,6 +4331,14 @@ class TypingBoosterEngine(IBus.Engine):
                 LOGGER.debug('Privacy: NOT recording and pushing context.')
             return
         stripped_commit_phrase = itb_util_core.strip_token(commit_phrase)
+        if re.search(r'\d', stripped_commit_phrase):
+            if self._debug_level > 1:
+                LOGGER.debug(
+                    'Not recording because of digits in commit phrase: “%s”',
+                    stripped_commit_phrase)
+            if push_context:
+                self.push_context(stripped_commit_phrase)
+            return
         if self._debug_level > 1:
             LOGGER.debug('input_phrase=%r commit_phrase=%r '
                          'p_phrase=%r pp_phrase=%r ppp_phrase=%r '
@@ -4347,12 +4355,16 @@ class TypingBoosterEngine(IBus.Engine):
             if self._debug_level > 1:
                 LOGGER.debug('self._record_mode=%d: Not recording: %r',
                              self._record_mode, commit_phrase)
+            if push_context:
+                self.push_context(stripped_commit_phrase)
             return
         if (self._record_mode == 2
             and not self.database.hunspell_obj.spellcheck(commit_phrase)):
             if self._debug_level > 1:
                 LOGGER.debug('self._record_mode=%d: Not recording: %r',
                              self._record_mode, commit_phrase)
+            if push_context:
+                self.push_context(stripped_commit_phrase)
             return
         if self._debug_level > 1:
             LOGGER.debug('recording and pushing context.')
@@ -4365,6 +4377,15 @@ class TypingBoosterEngine(IBus.Engine):
             and self.get_p_phrase()
             and self.get_pp_phrase()
             and self.get_ppp_phrase()):
+            if re.search(r'\d', self.get_p_phrase()):
+                if self._debug_level > 1:
+                    LOGGER.debug(
+                        'Not recording combined phrase, '
+                        'previous phrase contains digits: “%s”',
+                        self.get_p_phrase())
+                if push_context:
+                    self.push_context(stripped_commit_phrase)
+                return
             # Commit the current commit phrase and the previous
             # phrase as a single unit as well for better
             # completions. For example, if the current commit
@@ -4380,6 +4401,8 @@ class TypingBoosterEngine(IBus.Engine):
                         'self._record_mode=%d: Not recording multi: %r',
                         self._record_mode,
                         self.get_p_phrase() + ' ' + stripped_commit_phrase)
+                if push_context:
+                    self.push_context(stripped_commit_phrase)
                 return
             if (self._record_mode == 2
                 and not
@@ -4389,6 +4412,8 @@ class TypingBoosterEngine(IBus.Engine):
                         'self._record_mode=%d: Not recording multi: %r',
                         self._record_mode,
                         self.get_p_phrase() + ' ' + stripped_commit_phrase)
+                if push_context:
+                    self.push_context(stripped_commit_phrase)
                 return
             if self._debug_level > 1:
                 LOGGER.debug(
@@ -11190,12 +11215,24 @@ class TypingBoosterEngine(IBus.Engine):
             commit_phrase)
         stripped_input_phrase = itb_util_core.strip_token(input_phrase)
         stripped_commit_phrase = itb_util_core.strip_token(commit_phrase)
+        if not stripped_input_phrase or not stripped_commit_phrase:
+            if self._debug_level > 1:
+                LOGGER.debug(
+                    'Empty input or commit: NOT recording and pushing context')
+            return
         if (self._off_the_record
             or self._record_mode == 3
             or self._hide_input
             or self._input_hints & itb_util_gui.InputHints.PRIVATE):
             if self._debug_level > 1:
                 LOGGER.debug('Privacy: NOT recording and pushing context.')
+            return
+        if re.search(r'\d', stripped_commit_phrase):
+            if self._debug_level > 1:
+                LOGGER.debug(
+                    'Not recording because of digits in commit phrase: “%s”',
+                    stripped_commit_phrase)
+            self.push_context(stripped_commit_phrase)
             return
         if self._debug_level > 1:
             LOGGER.debug(
@@ -11207,23 +11244,20 @@ class TypingBoosterEngine(IBus.Engine):
                 self.get_p_phrase(), self.get_pp_phrase(), self._record_mode,
                 self.database.hunspell_obj.spellcheck(commit_phrase),
                 self.database.phrase_exists(commit_phrase))
-        if not stripped_input_phrase or not stripped_commit_phrase:
-            if self._debug_level > 1:
-                LOGGER.debug(
-                    'Empty input or commit: NOT recording and pushing context')
-            return
         if (self._record_mode == 1
             and not self.database.phrase_exists(stripped_commit_phrase)
             and not self.database.hunspell_obj.spellcheck(stripped_commit_phrase)):
             if self._debug_level > 1:
                 LOGGER.debug('self._record_mode=%d: Not recording: %r',
                              self._record_mode, stripped_commit_phrase)
+            self.push_context(stripped_commit_phrase)
             return
         if (self._record_mode == 2
             and not self.database.hunspell_obj.spellcheck(stripped_commit_phrase)):
             if self._debug_level > 1:
                 LOGGER.debug('self._record_mode=%d: Not recording: %r',
                              self._record_mode, stripped_commit_phrase)
+            self.push_context(stripped_commit_phrase)
             return
         if self._debug_level > 1:
             LOGGER.debug('recording and pushing context.')
