@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://github.com/mike-fabian/ibus-typing-booster/"
 "issues\n"
-"POT-Creation-Date: 2026-12-27 04:56+0100\n"
+"POT-Creation-Date: 2027-01-01 20:07+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -221,28 +221,28 @@ msgstr ""
 msgid "Preferences for ibus-typing-booster"
 msgstr ""
 
-#: engine/hunspell_table.py:7271
+#: engine/hunspell_table.py:7296
 msgid "Failed to import Google speech-to-text."
 msgstr ""
 
-#: engine/hunspell_table.py:7274
+#: engine/hunspell_table.py:7299
 msgid "Failed to import pyaudio."
 msgstr ""
 
-#: engine/hunspell_table.py:7279
+#: engine/hunspell_table.py:7304
 msgid "No supported language for speech recognition."
 msgstr ""
 
-#: engine/hunspell_table.py:7283
+#: engine/hunspell_table.py:7308
 #, python-format
 msgid "“Google application credentials” file “%s” not found."
 msgstr ""
 
-#: engine/hunspell_table.py:7294
+#: engine/hunspell_table.py:7319
 msgid "Failed to init Google speech-to-text. See debug.log."
 msgstr ""
 
-#: engine/hunspell_table.py:7401
+#: engine/hunspell_table.py:7426
 msgid "Google speech-to-text error. See debug.log."
 msgstr ""
 
@@ -331,27 +331,27 @@ msgstr ""
 msgid "Others, Miscellaneous, Various, Diverse"
 msgstr ""
 
-#: engine/itb_util_core.py:4812 engine/itb_util_core.py:5591
+#: engine/itb_util_core.py:4817 engine/itb_util_core.py:5596
 msgid "File not found"
 msgstr ""
 
-#: engine/itb_util_core.py:4815 engine/itb_util_core.py:5594
+#: engine/itb_util_core.py:4820 engine/itb_util_core.py:5599
 msgid "Permission error"
 msgstr ""
 
-#: engine/itb_util_core.py:4818 engine/itb_util_core.py:5597
+#: engine/itb_util_core.py:4823 engine/itb_util_core.py:5602
 msgid "Unicode decoding error"
 msgstr ""
 
-#: engine/itb_util_core.py:4821 engine/itb_util_core.py:5600
+#: engine/itb_util_core.py:4826 engine/itb_util_core.py:5605
 msgid "Unknown error"
 msgstr ""
 
-#: engine/itb_util_core.py:5569
+#: engine/itb_util_core.py:5574
 msgid "Native Keyboard"
 msgstr ""
 
-#: engine/itb_util_core.py:5571
+#: engine/itb_util_core.py:5576
 msgid ""
 "Direct keyboard input. This is not really an input method, it uses directly "
 "whatever comes from the current keyboard layout without any further changes. "
