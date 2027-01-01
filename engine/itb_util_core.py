@@ -4162,6 +4162,11 @@ def get_hunspell_dictionary_wordlist(
     # the regular expressions we use later to match words in the
     # dictionary slightly simpler and maybe a tiny bit faster:
     #
+    if re.match(r'^[0-9]+$', dic_buffer[0].strip()):
+        # remove first line, it is just the word count of the dictionary:
+        del dic_buffer[0]
+        if not dic_buffer:
+            return ('', '', [])
     word_list = [
         unicodedata.normalize(
             NORMALIZATION_FORM_INTERNAL,

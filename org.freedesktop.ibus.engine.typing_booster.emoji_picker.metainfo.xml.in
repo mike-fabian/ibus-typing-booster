@@ -41,6 +41,25 @@
   <url type="translate">https://translate.fedoraproject.org/projects/ibus-typing-booster/</url>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="2.31.9" date="2026-12-31" urgency="medium">
+      <url>https://github.com/mike-fabian/ibus-typing-booster/releases/tag/2.31.9</url>
+      <description>
+        <p>Bug fixes and enhancements</p>
+        <ul>
+          <li>
+            Avoid recording tokens containing digits in the database (Resolves:  github-issues:958)
+          </li>
+          <li>
+            Translation update from Weblate (lv 100%)
+          </li>
+        </ul>
+      </description>
+      <issues>
+        <issue url="https://github.com/mike-fabian/ibus-typing-booster/issues/958">
+          github-issues#958
+        </issue>
+      </issues>
+    </release>
     <release version="2.31.8" date="2026-12-28" urgency="medium">
       <url>https://github.com/mike-fabian/ibus-typing-booster/releases/tag/2.31.8</url>
       <description>

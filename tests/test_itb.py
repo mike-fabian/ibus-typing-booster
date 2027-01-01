@@ -706,6 +706,116 @@ class ItbTestCase(unittest.TestCase):
             self.engine.get_lookup_table().get_page_size(),
             5)
 
+    def test_avoid_recording_digits(self) -> None:
+        '''
+        https://github.com/mike-fabian/ibus-typing-booster/issues/958
+        '''
+        # Use tab enable option to suppress candidate list to be able
+        # to type any digit without accidentally committing by index:
+        self.engine.set_tab_enable(True, update_gsettings=False)
+        self.engine.set_current_imes(['NoIME'], update_gsettings=False)
+        self.engine.set_dictionary_names(['en_US'], update_gsettings=False)
+        # record everything:
+        self.engine.set_record_mode(0, update_gsettings=False)
+        # First something without digits which should get recorded:
+        self.engine.do_process_key_event(IBus.KEY_h, 0, 0)
+        self.engine.do_process_key_event(IBus.KEY_i, 0, 0)
+        self.assertEqual(self.engine.mock_preedit_text, 'hi')
+        self.assertEqual(self.engine.mock_committed_text, '')
+        # commit with space
+        self.engine.do_process_key_event(IBus.KEY_space, 0, 0)
+        self.assertEqual(self.engine.mock_preedit_text, '')
+        self.assertEqual(self.engine.mock_committed_text, 'hi ')
+        self.assertEqual(1, self.database.phrase_exists('hi'))
+        # Now something with digits:
+        self.engine.do_process_key_event(IBus.KEY_a, 0, 0)
+        self.engine.do_process_key_event(IBus.KEY_4, 0, 0)
+        self.assertEqual(self.engine.mock_preedit_text, 'a4')
+        self.assertEqual(self.engine.mock_committed_text, 'hi ')
+        # commit with space
+        self.engine.do_process_key_event(IBus.KEY_space, 0, 0)
+        self.assertEqual(self.engine.mock_preedit_text, '')
+        self.assertEqual(self.engine.mock_committed_text, 'hi a4 ')
+        # should not have been recorded because it contains digits:
+        self.assertEqual(0, self.database.phrase_exists('a4'))
+        # but it should have been pushed to the context
+        self.assertEqual(self.engine.get_p_phrase(), 'a4')
+        self.engine.set_current_imes(['hi-itrans'], update_gsettings=False)
+        self.engine.set_dictionary_names(['en_US'], update_gsettings=False)
+        self.engine.do_process_key_event(IBus.KEY_a, 0, 0)
+        self.engine.do_process_key_event(IBus.KEY_4, 0, 0)
+        self.assertEqual(self.engine.mock_preedit_text, 'अ४')
+        self.assertEqual(self.engine.mock_committed_text, 'hi a4 ')
+        # commit with space
+        self.engine.do_process_key_event(IBus.KEY_space, 0, 0)
+        self.assertEqual(self.engine.mock_preedit_text, '')
+        self.assertEqual(self.engine.mock_committed_text, 'hi a4 अ४ ')
+        # should not have been recorded because it contains digits:
+        self.assertEqual(0, self.database.phrase_exists('अ४'))
+
+    def test_avoid_recording_digits_when_focus_out(self) -> None:
+        '''
+        https://github.com/mike-fabian/ibus-typing-booster/issues/958
+        '''
+        # Use tab enable option to suppress candidate list to be able
+        # to type any digit without accidentally committing by index:
+        self.engine.set_tab_enable(True, update_gsettings=False)
+        self.engine.set_current_imes(['NoIME'], update_gsettings=False)
+        self.engine.set_dictionary_names(['en_US'], update_gsettings=False)
+        # record everything:
+        self.engine.set_record_mode(0, update_gsettings=False)
+        # First something without digits which should get recorded:
+        self.engine.do_process_key_event(IBus.KEY_h, 0, 0)
+        self.engine.do_process_key_event(IBus.KEY_i, 0, 0)
+        self.assertEqual(self.engine.mock_preedit_text, 'hi')
+        self.assertEqual(self.engine.mock_committed_text, '')
+        # commit by focus out:
+        self.engine.do_focus_out_id('')
+        self.assertEqual(self.engine.mock_preedit_text, '')
+        # The commit is done by ibus triggered by the focus out event
+        # so ibus-typing-booster doesn't know about it:
+        self.assertEqual(self.engine.mock_committed_text, '')
+        self.assertEqual(1, self.database.phrase_exists('hi'))
+        # Now something with digits:
+        self.engine.do_process_key_event(IBus.KEY_a, 0, 0)
+        self.engine.do_process_key_event(IBus.KEY_4, 0, 0)
+        self.assertEqual(self.engine.mock_preedit_text, 'a4')
+        self.assertEqual(self.engine.mock_committed_text, '')
+        # commit by focus out:
+        self.engine.do_focus_out_id('')
+        self.assertEqual(self.engine.mock_preedit_text, '')
+        # The commit is done by ibus triggered by the focus out event
+        # so ibus-typing-booster doesn't know about it:
+        self.assertEqual(self.engine.mock_committed_text, '')
+        # should not have been recorded because it contains digits:
+        self.assertEqual(0, self.database.phrase_exists('a4'))
+        # It should have been pushed to the context but focus out
+        # clears the context again:
+        self.assertEqual(self.engine.get_p_phrase(), '')
+
+    def test_avoid_recording_digits_in_double_tokens(self) -> None:
+        '''
+        https://github.com/mike-fabian/ibus-typing-booster/issues/958
+        '''
+        # Use tab enable option to suppress candidate list to be able
+        # to type any digit without accidentally committing by index:
+        self.engine.set_tab_enable(True, update_gsettings=False)
+        self.engine.set_current_imes(['NoIME'], update_gsettings=False)
+        self.engine.set_dictionary_names(['en_US'], update_gsettings=False)
+        # record everything:
+        self.engine.set_record_mode(0, update_gsettings=False)
+        for char in 'I have a4 paper ready ':
+            if char == ' ':
+                char = 'space'
+            self.engine.do_process_key_event(getattr(IBus, f'KEY_{char}'), 0, 0)
+        self.assertEqual(1, self.database.phrase_exists('I'))
+        self.assertEqual(1, self.database.phrase_exists('have'))
+        self.assertEqual(0, self.database.phrase_exists('a4'))
+        self.assertEqual(1, self.database.phrase_exists('paper'))
+        self.assertEqual(1, self.database.phrase_exists('ready'))
+        self.assertEqual(0, self.database.phrase_exists('a4 paper'))
+        self.assertEqual(1, self.database.phrase_exists('paper ready'))
+
     @unittest.skipUnless(
         testutils.get_hunspell_dictionary_length('en_US') >= 10000,
         'Skipping because en_US dictionary is suspiciously small, '
